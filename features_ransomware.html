@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Features sélectionnées – Ransomware</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+    th { background-color: #f2f2f2; }
+  </style>
+</head>
+<body>
+  <h2>Features sélectionnées pour la détection des ransomwares</h2>
+  <p>Définitions simplifiées selon CICFlowMeter.</p>
+  <table>
+    <thead>
+      <tr><th>Feature</th><th>Définition</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Source Port</td><td>Port TCP ou UDP du client initiant le flux.</td></tr>
+      <tr><td>Destination Port</td><td>Port serveur de destination dans le flux.</td></tr>
+      <tr><td>Flow Duration</td><td>Durée totale du flux en microsecondes (temps entre premier et dernier paquet).</td></tr>
+      <tr><td>Total Backward Packets</td><td>Nombre total de paquets dans la direction serveur → client.</td></tr>
+      <tr><td>Total Length of Bwd Packets</td><td>Taille cumulée en octets des paquets dans la direction inverse.</td></tr>
+      <tr><td>Bwd Packet Length Max</td><td>Taille maximale d’un paquet dans le sens serveur → client.</td></tr>
+      <tr><td>Bwd Packet Length Mean</td><td>Taille moyenne des paquets dans le sens serveur → client.</td></tr>
+      <tr><td>Bwd Packet Length Std</td><td>Écart-type des tailles des paquets dans le sens serveur → client.</td></tr>
+      <tr><td>Flow Bytes/s</td><td>Débit en octets par seconde sur l’ensemble du flux.</td></tr>
+      <tr><td>Flow Packets/s</td><td>Débit en paquets par seconde sur l’ensemble du flux.</td></tr>
+      <tr><td>Flow IAT Mean</td><td>Temps moyen entre l’arrivée de deux paquets successifs.</td></tr>
+      <tr><td>Flow IAT Std</td><td>Écart-type des inter-arrivées de paquets.</td></tr>
+      <tr><td>Flow IAT Max</td><td>Délai maximal entre deux arrivées de paquets.</td></tr>
+      <tr><td>Flow IAT Min</td><td>Délai minimal entre deux paquets dans le flux.</td></tr>
+      <tr><td>Fwd IAT Total</td><td>Somme des inter-arrivées dans le sens client → serveur.</td></tr>
+      <tr><td>Fwd IAT Mean</td><td>Délai moyen entre paquets envoyés du client au serveur.</td></tr>
+      <tr><td>Fwd IAT Std</td><td>Écart-type du délai entre paquets dans le sens client → serveur.</td></tr>
+      <tr><td>Fwd IAT Max</td><td>Délai maximal entre deux paquets dans le sens client → serveur.</td></tr>
+      <tr><td>Fwd IAT Min</td><td>Délai minimal dans le sens client → serveur.</td></tr>
+      <tr><td>Bwd IAT Total</td><td>Somme des inter-arrivées dans le sens serveur → client.</td></tr>
+      <tr><td>Bwd IAT Max</td><td>Inter-arrivée maximale dans le sens inverse.</td></tr>
+      <tr><td>Bwd Packets/s</td><td>Nombre de paquets par seconde dans le sens serveur → client.</td></tr>
+      <tr><td>Max Packet Length</td><td>Longueur maximale de tous les paquets dans le flux.</td></tr>
+      <tr><td>Packet Length Mean</td><td>Taille moyenne des paquets dans le flux global.</td></tr>
+      <tr><td>Packet Length Std</td><td>Écart‑type des longueurs de paquets dans le flux.</td></tr>
+      <tr><td>Average Packet Size</td><td>Taille moyenne (en octets) des paquets du flux.</td></tr>
+      <tr><td>Subflow Bwd Bytes</td><td>Octets moyens dans un sous‑flux serveur → client.</td></tr>
+      <tr><td>Init_Win_bytes_forward</td><td>Octets initiaux autorisés dans la fenêtre TCP client → serveur.</td></tr>
+      <tr><td>Init_Win_bytes_backward</td><td>Octets initiaux dans le sens serveur → client.</td></tr>
+      <tr><td>Active Mean</td><td>Durée moyenne pendant laquelle le flux est actif.</td></tr>
+      <tr><td>Active Max</td><td>Durée maximale d’activité continue du flux.</td></tr>
+      <tr><td>Active Min</td><td>Durée minimale d’activité.</td></tr>
+      <tr><td>Idle Max</td><td>Durée maximale où le flux est inactif.</td></tr>
+      <tr><td>Idle Min</td><td>Durée minimale d’inactivité.</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>
